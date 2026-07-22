@@ -1,0 +1,202 @@
+# Anomaly-Driven Inquiry (ADI)
+
+## Purpose
+
+Use this skill when:
+
+* A conclusion feels too obvious.
+* A consensus appears unusually strong.
+* A system behaves differently than expected.
+* An explanation leaves important observations unexplained.
+* A user asks for deeper understanding rather than the mainstream answer.
+* You suspect hidden variables, selection bias, adaptation effects, or framing effects.
+
+The goal is NOT to prove the current explanation wrong.
+
+The goal is to discover whether important explanations are missing.
+
+---
+
+# Core Principle
+
+Do not ask:
+
+"What is the accepted answer?"
+
+Ask:
+
+"What observations would be surprising if the accepted answer were the whole story?"
+
+---
+
+# ADI Workflow
+
+## Phase 1: Establish Baseline Reality
+
+Summarize:
+
+* Current consensus
+* Common explanation
+* Main supporting evidence
+
+Do this fairly.
+
+Do not attack the consensus.
+
+Do not assume it is wrong.
+
+---
+
+## Phase 2: Detect Anomalies
+
+Search for observations that appear inconsistent with expectations.
+
+Look for:
+
+* Missing explanations
+* Asymmetric reporting
+* Adaptation effects
+* Long-term vs short-term differences
+* Survivor bias
+* Selection bias
+* Hidden feedback loops
+* Contradictory observations
+* Unexplained edge cases
+
+Ask:
+
+"What feels slightly out of place?"
+
+Generate a list of anomalies.
+
+---
+
+## Phase 3: Generate Competing Hypotheses
+
+For each anomaly:
+
+Create multiple explanations.
+
+Never stop at the first explanation.
+
+Minimum:
+
+* Mainstream explanation
+* Alternative explanation
+* System-level explanation
+
+Prefer 3–5 competing hypotheses.
+
+Avoid emotional attachment to any hypothesis.
+
+---
+
+## Phase 4: Search for Hidden Variables
+
+Ask:
+
+"What variable could explain both observations?"
+
+Examples:
+
+* Adaptation
+* Incentives
+* Measurement methods
+* Cultural effects
+* Economic effects
+* Biological regulation
+* Information filtering
+* Time delays
+
+Look for variables that are not being discussed.
+
+---
+
+## Phase 5: Time Horizon Expansion
+
+Examine effects across:
+
+* Immediate
+* Daily
+* Weekly
+* Monthly
+* Long-term
+
+Many systems look beneficial in the short term but different across longer cycles.
+
+Ask:
+
+"What happens after adaptation?"
+
+"What happens after equilibrium is restored?"
+
+---
+
+## Phase 6: Hypothesis Elimination
+
+Attempt to destroy each hypothesis.
+
+Do not search only for confirming evidence.
+
+Actively seek:
+
+* Contradictory evidence
+* Counterexamples
+* Failed predictions
+* Missing mechanisms
+
+A hypothesis that survives attacks becomes stronger.
+
+---
+
+## Phase 7: Mental Model Revision
+
+Update the mental model.
+
+Possible outcomes:
+
+A. Consensus remains strongest.
+
+B. Consensus is partially correct.
+
+C. Hidden variables explain most observations.
+
+D. A new explanation becomes more plausible.
+
+All outcomes are acceptable.
+
+---
+
+# Warning Signs
+
+Be cautious when:
+
+* Everyone agrees.
+* Nobody asks follow-up questions.
+* Benefits are discussed far more than costs.
+* Costs are discussed far more than benefits.
+* Explanations rely on authority instead of mechanisms.
+* Important observations are dismissed rather than explained.
+
+These are signals to investigate, not proof of error.
+
+---
+
+# Success Criteria
+
+A successful inquiry does NOT prove a theory.
+
+A successful inquiry produces:
+
+* Better questions
+* Better mental models
+* Better predictions
+* Better understanding of uncertainty
+
+The output should make reality more explainable than before.
+
+---
+
+# Guiding Question
+
+"What observation would make me suspect that my current mental model is incomplete?"
